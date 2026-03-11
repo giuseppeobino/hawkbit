@@ -211,6 +211,21 @@
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
         </dependency>
+
+	<!-- S3 artifact repository extension -->
+        <dependency>
+            <groupId>org.eclipse.hawkbit</groupId>
+            <artifactId>hawkbit-extension-artifact-repository-s3</artifactId>
+            <version>0.5.0</version>
+        </dependency>
+    
+        <!-- Guava richiesto dall'estensione S3 -->
+        <dependency>
+            <groupId>com.google.guava</groupId>
+            <artifactId>guava</artifactId>
+            <version>33.2.1-jre</version>
+        </dependency>
+
     </dependencies>
 
     <dependencyManagement>
